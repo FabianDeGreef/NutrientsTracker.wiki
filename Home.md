@@ -19,7 +19,7 @@ The user can see the existing Day Totals inside the table by there date and cons
 The user can select and load an existing Day Total from the table which is unique per user
 The user can remove a day Total from the table
 
-Adding Products and Display Products
+_**Adding Products and Display Products**_
 
 The user can add and save a new product. The product text fields and properties are in real-time validated when invalid default values will be inserted
 The user can add a product image by using the camera or the library
